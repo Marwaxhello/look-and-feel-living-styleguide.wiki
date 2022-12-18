@@ -12,4 +12,5 @@ Bij ieder onderwerp hadden we 2 post-its gezet met de vragen: "Wat zien we?" en 
 
 Ook hebben we een takenverdeling gemaakt, waar iedereen het mee eens was.
 
+<img width="244" alt="Screenshot 2022-12-18 at 22 11 17" src="https://user-images.githubusercontent.com/112861555/208319865-af323476-6414-4f5a-ae48-84c730fc71c5.png">
 
