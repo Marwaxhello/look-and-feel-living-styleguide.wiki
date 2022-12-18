@@ -3,4 +3,13 @@
 
 Voor we aan de opdracht begonnen hebben we eerst een miro bord gemaakt, in dit bord hebben we de onderwerpen apart geplaatst. We hebben in ieder onderwerp screenshots gezet met wat we op de website hadden gevonden, maar ook wat je zelf had gemaakt wat bij het onderwerp paste. 
 
+### Miro Bord
 <img width="873" alt="Screenshot 2022-12-18 at 22 09 34" src="https://user-images.githubusercontent.com/112861555/208319691-3ad7e783-f2e8-45f5-ba39-d946fb55b37c.png">
+
+Bij ieder onderwerp hadden we 2 post-its gezet met de vragen: "Wat zien we?" en "Wat worden de nieuwe regels?" Dit hebben we ook met elkaar aangevuld. Als je wat zag zette je het erbij en als je iets kwijt wilde over de nieuwe regels kon je dat in de andere post-it kwijt.
+
+<img width="489" alt="Screenshot 2022-12-18 at 21 59 29" src="https://user-images.githubusercontent.com/112861555/208319801-cfa7f27c-6126-487b-9ba9-b1dbea27fa4d.png">
+
+Ook hebben we een takenverdeling gemaakt, waar iedereen het mee eens was.
+
+
