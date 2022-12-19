@@ -1,1 +1,6 @@
 <img width="273" alt="Screenshot 2022-12-18 at 21 52 15" src="https://user-images.githubusercontent.com/112861555/208320293-0d7193f0-ce7d-4002-be7c-29fb2da4913d.png">
+
+<img width="1507" alt="Screenshot 2022-12-19 at 10 39 35" src="https://user-images.githubusercontent.com/112861555/208395215-e52a7526-820d-49e3-97f8-e203fceb1f61.png">
+
+Met de groep van Vini Mini hebben wij bij de analysefase de onderwerpen van de interface inventory verdeeld. Twee van het team zijn samen begonnen aan het coderen van de basis. Hierdoor stond er een voorbeeld van hoe de pagina's er qua design uit moesten zien om consistentie te behouden. De overige teamleden zijn vervolgens blanco begonnen met hun eigen pagina. Toen alles klaar was is er een deadline bepaald voor het uploaden van de pagina's in GitHub. Hierdoor zijn er geen conflicten ontstaan en was alles duidelijk. Daarna zijn alle pagina's in de code aan elkaar gelinkt en was onze Living Style Guide af. De website staat online.
+
